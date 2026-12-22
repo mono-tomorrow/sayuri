@@ -9,7 +9,7 @@
  * message so the agent never continues with guessed values.
  */
 
-import { fetch } from "node-fetch";
+import fetch  from "node-fetch";
 
 export type Candle = {
   time: number; // epoch ms of candle open
